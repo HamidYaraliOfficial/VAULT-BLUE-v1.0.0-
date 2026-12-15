@@ -1,0 +1,9 @@
+bd08595cc6a2b41f91790e3df618f174c3a20cc84e5e0fab509d48f6d5e145e4  ./app.css
+62a40ded1e1d6afc6ad2778975e4b2a5fd3368f1cc78843626eb5975a6fa5c11  ./app.js
+4831ae6cc3c5e0191e37991c77758518761d92543f8cefff7c77e941d1507d8f  ./boot.js
+17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31  ./fonts/OFL-Vazirmatn.txt
+836fae7d42d83faa249bc00e0099592be98a1fa260d22d82f269b6091e585627  ./fonts/Vazirmatn-Bold.woff2
+3333e31188a2b628db8780ca22fd5aad85bc083ccee9beb8d4d52db18cb98d48  ./fonts/Vazirmatn-Medium.woff2
+e382101336c6eb32cfb31381c027d02d2e0354bad08f6a395d4088beb3db3d91  ./fonts/Vazirmatn-Regular.woff2
+31f6635bed56f14e00df9206ae9b81dd5dc734db47c4d9deafbd9c97e4ab259c  ./index.html
+clean 'npm ci' rebuild produced a byte-identical web payload to the one inside the APK (8/8 files)

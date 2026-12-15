@@ -1,0 +1,16 @@
+✔ PBKDF2-HMAC-SHA256 known answer (RFC 7914 / widely published vector) (9.987168ms)
+✔ AES-256-GCM: round trip, unique IVs, tamper detection, AAD binding (3.61949ms)
+✔ no IV repeats in 5000 encryptions (212.747588ms)
+✔ TOTP RFC 6238 test vectors (SHA1/SHA256/SHA512, 8 digits) (2.836334ms)
+✔ HOTP RFC 4226 vectors + base32 + otpauth parsing (1.802951ms)
+✔ password generator honours constraints and uses full length (132.565008ms)
+✔ vault lifecycle: create, lock, unlock, wrong password, recovery key, change master (26.398727ms)
+✔ encrypted backup: roundtrip, wrong password, tamper, import never overwrites (9.220359ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 454.236429

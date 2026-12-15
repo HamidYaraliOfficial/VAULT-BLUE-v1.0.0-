@@ -1,0 +1,46 @@
+Signer #1:
+
+Certificate #1:
+Owner: CN=Hamid Yarali, OU=Vault Blue, O=Hamid Yarali
+Issuer: CN=Hamid Yarali, OU=Vault Blue, O=Hamid Yarali
+Serial number: 84cc83decb53271b
+Valid from: Mon Dec 14 20:44:18 UTC 2026 until: Wed Oct 22 20:44:18 UTC 2059
+Certificate fingerprints:
+	 SHA1: 82:CC:EA:73:F6:E3:D1:66:1C:D2:52:01:54:00:26:A6:3D:08:67:E8
+	 SHA256: 38:AB:0F:43:18:0A:22:0E:AC:5A:C4:52:0C:A7:09:BD:47:A8:21:57:6C:D3:B6:A5:DC:65:E2:A7:E8:D9:DA:1D
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 04 73 9C C8 51 F6 94 0D   8C 25 C8 90 DD 08 62 FD  .s..Q....%....b.
+0010: E0 9B 2C BC                                        ..,.
+]
+]
+
+
+
+--- signature verification ---
+source:
+	/home/claude/VaultBlue_Android/Source/build/out
+zipalign location: BUILT_IN 
+	/tmp/uapksigner-15452871804373150008/linux-zipalign-33_0_23821206384884505481.tmp
+
+01. vaultblue-1.0.0-release.apk
+
+	VERIFY
+	file: /home/claude/VaultBlue_Android/Source/build/out/vaultblue-1.0.0-release.apk (0.68 MiB)
+	checksum: d4a344f2a8d98b5d025a4647aa24109acfd4db9d08ac3c734ce4092eef9b117b (sha256)
+	- zipalign verified
+	- signature verified [v2, v3]
+		Subject: CN=Hamid Yarali, OU=Vault Blue, O=Hamid Yarali
+		SHA256: 38ab0f43180a220eac5ac4520ca709bd47a821576cd3b6a5dc65e2a7e8d9da1d / SHA384withRSA
+		Expires: Wed Oct 22 20:44:18 UTC 2059
+	- verify with provided hash successful (38ab0f43)
+
+[Tue Dec 15 08:19:10 UTC 2026][v1.3.0]
+Successfully processed 1 APKs and 0 errors in 0.23 seconds.

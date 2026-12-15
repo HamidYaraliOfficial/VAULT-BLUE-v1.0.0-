@@ -1,0 +1,36 @@
+PASS boots from virtual origin, RTL fa
+PASS boot splash removed
+PASS welcome: no horizontal overflow
+PASS weak master rejected
+PASS recovery key has 8 groups
+PASS dashboard visible after creation
+PASS storage holds no plaintext secrets
+PASS detail shows username
+PASS password revealed on request
+PASS detail: no overflow
+PASS Back -> menu (detail to previous)
+PASS Back at root -> exit
+PASS vault locks when app goes to background
+PASS wrong master password rejected
+PASS unlock with master password
+PASS unlock with recovery key
+PASS generator makes 20-char password
+PASS generator: no overflow
+PASS TOTP code matches independent RFC 6238 implementation
+PASS health center renders score
+PASS backup is encrypted text, verified
+PASS restore check validates backup
+PASS backup page: no overflow
+PASS switch to English: LTR + translated title
+PASS settings (LTR): no overflow
+PASS home (LTR): no overflow
+PASS no external requests
+PASS no JS errors / console errors
+PASS 360x640 fa welcome fits
+PASS 360x640 fa create fits
+PASS 360x640 en welcome fits
+PASS 360x640 en create fits
+PASS boots with modern APIs removed (legacy WebView simulation)
+PASS broken app.js shows diagnostics (stage, error, WebView, size)
+
+34/34 checks passed

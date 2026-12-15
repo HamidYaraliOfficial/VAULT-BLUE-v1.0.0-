@@ -1,0 +1,51 @@
+// Gradle build for Android Studio / GitHub Actions. NOTE: this Gradle project was written but could NOT be executed in the
+// sandbox where the APK was produced (Google/Maven hosts are blocked there). The shipped APK was built by scripts/build-apk.mjs.
+import groovy.json.JsonSlurper
+
+def pkg = new JsonSlurper().parse(file("$rootDir/../package.json"))
+def (maj, min, pat) = pkg.version.tokenize('.').collect { it as int }
+
+def ksProps = new Properties()
+def ksFile = file(System.getenv('VB_PROPS') ?: "$rootDir/../../Keystore/keystore.properties")
+if (ksFile.exists()) ksFile.withInputStream { ksProps.load(it) }
+def ksPath = System.getenv('VB_KS_PATH') ?: ksProps.getProperty('storeFile')
+def ksPass = System.getenv('VB_KS_PASS') ?: ksProps.getProperty('storePassword')
+def ksAlias = System.getenv('VB_KS_ALIAS') ?: ksProps.getProperty('storeAlias')
+def keyPass = System.getenv('VB_KEY_PASS') ?: ksProps.getProperty('keyPassword') ?: ksPass
+
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.hamidyarali.vaultblue'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hamidyarali.vaultblue'
+        minSdk 24
+        targetSdk 34
+        versionCode maj * 10000 + min * 100 + pat
+        versionName pkg.version
+    }
+    signingConfigs {
+        release {
+            if (ksPath && ksPass && ksAlias) { storeFile file(ksPath); storePassword ksPass; keyAlias ksAlias; keyPassword keyPass }
+            enableV1Signing true; enableV2Signing true; enableV3Signing true
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            debuggable false
+            signingConfig signingConfigs.release   // never falls back to the debug key
+        }
+    }
+    sourceSets.main {
+        res.srcDirs = ["$rootDir/../apk-template/res"]
+        assets.srcDirs = ["$rootDir/../dist/assets"]   // contains www/ (run "npm run build" first)
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+// Refuse to build a release without a real key (prevents "signed with debug key" rejections).
+tasks.matching { it.name == 'validateSigningRelease' }.configureEach {
+    doFirst { if (!(ksPath && ksPass && ksAlias)) throw new GradleException('Release keystore not configured (Keystore/keystore.properties or VB_KS_* env).') }
+}
