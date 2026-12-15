@@ -1,0 +1,55 @@
+﻿نام فارسی برنامه
+والت بلو
+
+نام انگلیسی برنامه
+Vault Blue
+
+توضیحات کوتاه فارسی
+مدیریت رمز، یادداشت و کد دومرحله‌ای؛ آفلاین و رمزگذاری‌شده
+
+توضیحات کوتاه انگلیسی
+Offline encrypted password manager with notes and 2FA codes
+
+توضیحات فارسی
+والت بلو یک گاوصندوق دیجیتال برای رمزهای عبور و اطلاعات محرمانهٔ شماست که کاملاً آفلاین کار می‌کند. هیچ اطلاعاتی از گوشی شما خارج نمی‌شود: برنامه مجوز اینترنت ندارد، تبلیغ ندارد، خرید درون‌برنامه‌ای ندارد و هیچ داده‌ای جمع‌آوری نمی‌کند.
+
+همهٔ اطلاعات با رمزنگاری AES-256-GCM روی خود گوشی رمزگذاری می‌شود و کلید آن از «رمز اصلی» شما ساخته می‌شود. رمز اصلی هیچ‌جا ذخیره نمی‌شود و درب پشتی وجود ندارد؛ برای همین یک «کلید بازیابی» به شما داده می‌شود که باید روی کاغذ نگه دارید.
+
+امکانات:
+• ذخیرهٔ رمز ورود حساب‌ها، یادداشت‌های امن (با ۱۰ قالب آماده)، کارت بانکی، اطلاعات هویتی، رمز وای‌فای و کلیدهای توسعه‌دهنده
+• چند گاوصندوق مستقل، هرکدام با کلید رمزنگاری جدا
+• دسته‌بندی قابل ویرایش، برچسب، علاقه‌مندی‌ها، جست‌وجو و فیلتر، تاریخچهٔ رمز، سطل زباله
+• مولد رمز تصادفی (۸ تا ۱۲۸ نویسه) با تنظیمات کامل و قالب‌های آماده، مولد عبارت عبور و تحلیل قدرت رمز
+• مرکز سلامت رمزها: پیدا کردن رمزهای ضعیف، تکراری و مشابه، حساب‌های بدون تأیید دومرحله‌ای و آدرس‌های ناامن، با امتیاز امنیتی قابل‌توضیح
+• احراز هویت دومرحله‌ای (TOTP) داخلی با شمارش معکوس، و نگهداری کدهای بازیابی
+• قفل خودکار، قفل هنگام رفتن به پس‌زمینه، قفل اضطراری، پاک‌سازی خودکار کلیپ‌بورد و جلوگیری از اسکرین‌شات
+• پشتیبان رمزگذاری‌شده با بررسی خودکار سلامت و بازیابی بدون بازنویسی اطلاعات فعلی، و اشتراک‌گذاری امن موارد انتخابی
+• رابط فارسی (راست‌به‌چپ) و انگلیسی، حالت روشن و تاریک، چند طیف آبی، تغییر اندازهٔ فونت
+
+نیازمندی: اندروید ۷٫۰ یا بالاتر.
+
+توجه: اگر رمز اصلی و کلید بازیابی را هر دو گم کنید، هیچ‌کس نمی‌تواند اطلاعات را بازیابی کند. قابلیت‌هایی مانند تکمیل خودکار سیستم، اثر انگشت و همگام‌سازی ابری در این نسخه وجود ندارد.
+
+سازندگان: حمید یارعلی و حامد یارعلی (Hamid & Hamed Yarali)
+
+توضیحات انگلیسی
+Vault Blue is a digital vault for your passwords and private information that works completely offline. Nothing ever leaves your phone: the app has no internet permission, no ads, no in-app purchases and collects no data.
+
+Everything is encrypted on the device with AES-256-GCM using a key derived from your master password. The master password is never stored and there is no backdoor, so you also get a recovery key to keep on paper.
+
+Features:
+• Store logins, secure notes (10 ready templates), payment cards, identities, Wi-Fi passwords and developer keys
+• Multiple independent vaults, each with its own encryption key
+• Editable categories, tags, favorites, search and filters, password history, trash
+• Random password generator (8–128 characters) with full options and profiles, passphrase generator and strength analyzer
+• Password Health Center: finds weak, reused and similar passwords, accounts without two-factor and insecure links, with an explainable security score
+• Built-in two-factor codes (TOTP) with countdown, plus recovery-codes manager
+• Auto-lock, lock on background, emergency lock, automatic clipboard clearing and screenshot protection
+• Encrypted backup with automatic verification, restore that never overwrites existing data, and secure sharing of selected items
+• Persian (RTL) and English interface, light and dark mode, several blue shades, adjustable font size
+
+Requires Android 7.0 or later.
+
+Please note: if you lose both the master password and the recovery key, nobody can recover your data. System autofill, fingerprint unlock and cloud sync are not available in this version.
+
+Developers: Hamid Yarali & Hamed Yarali

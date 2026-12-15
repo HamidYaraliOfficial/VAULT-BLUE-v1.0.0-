@@ -1,0 +1,126 @@
+=====================================================================
+ VAULT BLUE · والت بلو — متن‌های استوری کافه‌بازار و مایکت
+ Store listing texts for Cafe Bazaar & Myket
+ سازندگان / Developers: Hamid Yarali (حمید یارعلی) & Hamed Yarali (حامد یارعلی)
+ این برنامه بازی نیست؛ یک برنامهٔ کاربردی است.  /  This is a utility app, not a game.
+=====================================================================
+نکته: دقیقاً همین متن‌ها را در فیلدهای هر دو بازار کپی کنید. حد دقیق طول فیلد «توضیحات کوتاه» در هر بازار را
+نمی‌توانم تأیید کنم؛ متن کوتاه زیر ۷۰ نویسه نوشته شده تا در هر دو جا جا شود. اگر بازار کمتر خواست، کوتاه‌ترش کنید.
+
+---------------------------------------------------------------------
+1) نام فارسی برنامه  (فقط نام؛ بدون قیمت، امتیاز، ایموجی و نماد)
+---------------------------------------------------------------------
+والت بلو
+
+(جایگزین بدون نماد، اگر بازار نام تکراری گرفت:  والت بلو گاوصندوق رمز)
+
+---------------------------------------------------------------------
+2) نام انگلیسی برنامه
+---------------------------------------------------------------------
+Vault Blue
+
+---------------------------------------------------------------------
+3) توضیحات کوتاه فارسی
+---------------------------------------------------------------------
+مدیریت رمز، یادداشت و کد دومرحله‌ای؛ آفلاین و رمزگذاری‌شده
+
+---------------------------------------------------------------------
+4) توضیحات کوتاه انگلیسی
+---------------------------------------------------------------------
+Offline encrypted password manager with notes and 2FA codes
+
+---------------------------------------------------------------------
+5) توضیحات کامل فارسی
+---------------------------------------------------------------------
+والت بلو یک گاوصندوق دیجیتال برای رمزهای عبور و اطلاعات محرمانهٔ شماست که کاملاً آفلاین کار می‌کند. هیچ اطلاعاتی از گوشی شما خارج نمی‌شود: برنامه مجوز اینترنت ندارد، تبلیغ ندارد، خرید درون‌برنامه‌ای ندارد و هیچ داده‌ای جمع‌آوری نمی‌کند.
+
+همهٔ اطلاعات با رمزنگاری AES-256-GCM روی خود گوشی رمزگذاری می‌شود و کلید آن از «رمز اصلی» شما ساخته می‌شود. رمز اصلی هیچ‌جا ذخیره نمی‌شود و درب پشتی وجود ندارد؛ برای همین یک «کلید بازیابی» به شما داده می‌شود که باید روی کاغذ نگه دارید.
+
+امکانات:
+• ذخیرهٔ رمز ورود حساب‌ها، یادداشت‌های امن (با ۱۰ قالب آماده)، کارت بانکی، اطلاعات هویتی، رمز وای‌فای و کلیدهای توسعه‌دهنده
+• چند گاوصندوق مستقل، هرکدام با کلید رمزنگاری جدا
+• دسته‌بندی قابل ویرایش، برچسب، علاقه‌مندی‌ها، جست‌وجو و فیلتر، تاریخچهٔ رمز، سطل زباله
+• مولد رمز تصادفی (۸ تا ۱۲۸ نویسه) با تنظیمات کامل و قالب‌های آماده، مولد عبارت عبور و تحلیل قدرت رمز
+• مرکز سلامت رمزها: پیدا کردن رمزهای ضعیف، تکراری و مشابه، حساب‌های بدون تأیید دومرحله‌ای و آدرس‌های ناامن، با امتیاز امنیتی قابل‌توضیح
+• احراز هویت دومرحله‌ای (TOTP) داخلی با شمارش معکوس، و نگهداری کدهای بازیابی
+• قفل خودکار، قفل هنگام رفتن به پس‌زمینه، قفل اضطراری، پاک‌سازی خودکار کلیپ‌بورد و جلوگیری از اسکرین‌شات
+• پشتیبان رمزگذاری‌شده با بررسی خودکار سلامت و بازیابی بدون بازنویسی اطلاعات فعلی، و اشتراک‌گذاری امن موارد انتخابی
+• رابط فارسی (راست‌به‌چپ) و انگلیسی، حالت روشن و تاریک، چند طیف آبی، تغییر اندازهٔ فونت
+
+نیازمندی: اندروید ۷٫۰ یا بالاتر.
+
+توجه: اگر رمز اصلی و کلید بازیابی را هر دو گم کنید، هیچ‌کس نمی‌تواند اطلاعات را بازیابی کند. قابلیت‌هایی مانند تکمیل خودکار سیستم، اثر انگشت و همگام‌سازی ابری در این نسخه وجود ندارد.
+
+سازندگان: حمید یارعلی و حامد یارعلی (Hamid & Hamed Yarali)
+
+---------------------------------------------------------------------
+6) توضیحات کامل انگلیسی
+---------------------------------------------------------------------
+Vault Blue is a digital vault for your passwords and private information that works completely offline. Nothing ever leaves your phone: the app has no internet permission, no ads, no in-app purchases and collects no data.
+
+Everything is encrypted on the device with AES-256-GCM using a key derived from your master password. The master password is never stored and there is no backdoor, so you also get a recovery key to keep on paper.
+
+Features:
+• Store logins, secure notes (10 ready templates), payment cards, identities, Wi-Fi passwords and developer keys
+• Multiple independent vaults, each with its own encryption key
+• Editable categories, tags, favorites, search and filters, password history, trash
+• Random password generator (8–128 characters) with full options and profiles, passphrase generator and strength analyzer
+• Password Health Center: finds weak, reused and similar passwords, accounts without two-factor and insecure links, with an explainable security score
+• Built-in two-factor codes (TOTP) with countdown, plus recovery-codes manager
+• Auto-lock, lock on background, emergency lock, automatic clipboard clearing and screenshot protection
+• Encrypted backup with automatic verification, restore that never overwrites existing data, and secure sharing of selected items
+• Persian (RTL) and English interface, light and dark mode, several blue shades, adjustable font size
+
+Requires Android 7.0 or later.
+
+Please note: if you lose both the master password and the recovery key, nobody can recover your data. System autofill, fingerprint unlock and cloud sync are not available in this version.
+
+Developers: Hamid Yarali & Hamed Yarali
+
+---------------------------------------------------------------------
+7) یادداشت برای بررسی‌کنندهٔ بازار / Note for the store reviewer
+---------------------------------------------------------------------
+Package name : com.hamidyarali.vaultblue
+Version      : 1.0.0   (versionCode 10000)   minSdk 24 / targetSdk 34
+Signing      : release key, certificate CN=Hamid Yarali, OU=Vault Blue, O=Hamid Yarali (NOT the Android debug key);
+               signature schemes v1 + v2 + v3, zip-aligned. SHA-256 of cert: 38:AB:0F:43:18:0A:22:0E:AC:5A:C4:52:0C:A7:09:BD:47:A8:21:57:6C:D3:B6:A5:DC:65:E2:A7:E8:D9:DA:1D
+Permissions  : none (no INTERNET, no storage, no camera, no contacts).
+Network/data : fully offline, no data collection, no ads, no analytics, no third-party SDKs, no in-app purchases.
+Content      : 100% original (code, logo, texts). Libraries: zxcvbn (MIT), BIP-39 word list (MIT), Vazirmatn font (OFL).
+Category     : utility / tools (this is NOT a game).
+Note         : the app sets FLAG_SECURE (blocks screenshots by design, because it shows passwords) — please use a device
+               screen recorder or the screenshots we attached.
+
+Quick test (about 2 minutes):
+ 1. Open the app -> tap "شروع / Get started" -> choose a master password of at least 10 characters (e.g. a 4-word phrase).
+ 2. A recovery key (8 groups of 4 characters) appears. To continue, type group 3 and group 7 of that key, then confirm.
+ 3. Home screen -> "رمز جدید / New login": enter a title, a username and any password -> Save.
+ 4. Tap the lock icon (top) to lock; unlock again with the master password.
+ 5. Open the "مولد رمز / Generate" tab to see the password generator; open "More -> Password Health" for the security score.
+ Language (Persian/English), dark mode and clipboard timeout are in More -> Settings.
+
+برای بررسی‌کننده (فارسی): برنامه کاملاً آفلاین است و هیچ مجوزی ندارد. امضا با کلید ریلیز اختصاصی انجام شده (نه کلید دیباگ).
+برای تست سریع: شروع ← رمز اصلی حداقل ۱۰ نویسه ← در صفحهٔ کلید بازیابی، گروه سوم و هفتم را تایپ کنید ← «رمز جدید» ← قفل و بازکردن.
+چون برنامه رمز نشان می‌دهد، اسکرین‌شات سیستم عمداً بسته است (FLAG_SECURE).
+
+---------------------------------------------------------------------
+8) پیشنهاد دسته‌بندی و رده‌بندی سنی
+---------------------------------------------------------------------
+دسته‌بندی پیشنهادی: ابزار / Tools (یا بهره‌وری / Productivity). برنامه «بازی» نیست.
+رده‌بندی سنی را خودتان در پنل انتخاب می‌کنید (محتوای برنامه: بدون خشونت، بدون محتوای نامناسب).
+
+---------------------------------------------------------------------
+9) تصاویر استوری
+---------------------------------------------------------------------
+پوشه‌های Screenshots/Bazaar_Myket/fa و /en: هر کدام ۹ تصویر ۱۶۰۰×۹۰۰ (افقی). اگر بازار عمودی خواست، ابعاد ۹۰۰×۱۶۰۰ را از همین تصاویر
+با برش/چرخش بسازید یا از من بخواهید نسخهٔ عمودی بسازم. توجه: این تصاویر از رابط واقعی برنامه ساخته شده‌اند ولی «شبیه‌سازی» هستند
+(داده‌های نمایشی)، نه عکس از گوشی واقعی. آیکون: Logo/logo-512.png (۵۱۲×۵۱۲ PNG).
+
+---------------------------------------------------------------------
+10) یادآوری قوانین بازار
+---------------------------------------------------------------------
+• انتشار حداکثر ۳ روز کاری پس از هر ارسال انجام می‌شود (پنجشنبه و جمعه کاری نیست).
+• پیام‌های بازار به ایمیل ثبت‌نام توسعه‌دهنده می‌آید؛ آن را چک کنید.
+• نام برنامه نباید قیمت، امتیاز، ایموجی یا نماد داشته باشد.
+• پیام رایج «بسته نباید با کلید دیباگ امضا شده باشد»: این APK با کلید ریلیز امضا شده و این پیام نباید بیاید.
+• برای هر نسخهٔ بعدی همان کلید (پوشهٔ Keystore) و versionCode بالاتر لازم است.

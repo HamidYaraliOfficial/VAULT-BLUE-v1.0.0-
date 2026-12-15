@@ -1,0 +1,38 @@
+=====================================================================
+ Vault Blue — guide (v1.0.0)
+ Developers: Hamid Yarali & Hamed Yarali.  A utility app (password manager), not a game.
+=====================================================================
+
+1) Install for testing
+ - Copy APK/vaultblue-1.0.0-release.apk to an Android 7.0+ phone and allow "install unknown apps" for the app you open it with.
+ - IMPORTANT: this APK has NOT been run on a real phone or an emulator in the sandbox where it was built (it was built, signed and
+   structurally inspected only). Install it on a real phone first. If it hangs on the loading screen, the app prints a diagnostics page
+   (stage, error, WebView version, WebCrypto, screen size) after ~12 s, or immediately on a script error. The app blocks on-device screenshots on purpose (FLAG_SECURE, also on that page), so photograph the screen with another device and send the photo.
+
+2) First run
+ - Get started -> master password (>= 10 chars, strong; a multi-word passphrase is best) -> write the recovery key (8 groups of 4) on paper
+   and type groups 3 and 7 to confirm. There is no backdoor: lose both = data lost.
+ - Backups: More -> Backup. Copy the encrypted text somewhere safe; keep the backup password separately.
+
+3) Upload to Cafe Bazaar / Myket
+ - Upload the APK only (no AAB was produced). Copy names/descriptions/reviewer note from StoreListing/Store_Listing_Bazaar_Myket.txt.
+ - Screenshots: Screenshots/Bazaar_Myket/fa and /en (1600x900). Icon 512x512: Logo/logo-512.png.
+ - Publication takes up to 3 working days (Thu/Fri are not working days); messages go to the developer's registration e-mail.
+ - The APK is signed with the release key (not the debug key). Package com.hamidyarali.vaultblue, version 1.0.0, versionCode 10000, no permissions.
+
+4) Signing key
+ - Keystore/ holds the key and its password (KEYSTORE_INFO.txt). NEVER publish it. Keep two offline copies; every future update needs the same key.
+ - The key was generated in a cloud sandbox. For a key that only ever existed on your PC, run `npm run keystore` on your computer in Source/
+   and rebuild with `npm run apk` BEFORE the first public release (the certificate will change).
+
+5) GitHub
+ - Upload the contents of Source/ only (not Keystore/). The included .gitignore blocks keys.
+
+6) Rebuild
+ - See Source/docs/BUILD.md. Offline script: npm ci -> npm test -> npm run keystore -> npm run apk (Node 18+, JDK 11+).
+ - The Gradle/Android Studio and GitHub Actions builds were written but not executed here. Bump `version` in Source/package.json for every release.
+
+7) Limitations
+ - Not implemented: Autofill service, Passkeys, biometric unlock, QR scan, attachments, online breach check, cloud sync, device transfer, PRO tier.
+ - PBKDF2-SHA256 instead of Argon2id. No independent security audit. No AAB. Screenshots are simulated renders of the real UI, not photos of a phone.
+ - Test details: Source/docs/TEST_REPORT.md
